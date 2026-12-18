@@ -12,9 +12,9 @@
 <meta property="og:title" content="Official Credential Verification Registry · El Aprendiz Eléctrico Academy">
 <meta property="og:description" content="Verify the authenticity and status of an El Aprendiz Eléctrico Academy certificate of completion.">
 <meta property="og:url" content="https://verify.elaprendizelectrico.com/">
-<meta property="og:image" content="https://verify.elaprendizelectrico.com/seal-eae.webp?v=3">
+<meta property="og:image" content="https://verify.elaprendizelectrico.com/seal-eae.webp?v=5">
 <meta name="theme-color" content="#0f172a">
-<link rel="icon" type="image/webp" href="seal-eae.webp?v=3">
+<link rel="icon" type="image/webp" href="seal-eae.webp?v=5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -149,7 +149,7 @@ footer a{color:#475569}
 </head>
 <body>
 <header class="top"><div class="in">
-<img class="em" src="seal-eae.webp?v=3" width="58" height="58" alt="Official seal of El Aprendiz Eléctrico Academy">
+<img class="em" src="seal-eae.webp?v=5" width="58" height="58" alt="Official seal of El Aprendiz Eléctrico Academy">
 <div class="brand"><div class="n">EL APRENDIZ ELÉCTRICO ACADEMY — EAE</div><div class="s">Official Credential Verification Registry</div><div class="w"><a href="https://elaprendizelectrico.com/">elaprendizelectrico.com</a></div></div>
 </div></header>
 <main><div id="r"><div class="sheet"><div class="status"><div class="txt"><p>Checking the digital signature…</p></div></div></div></div></main>
@@ -173,7 +173,7 @@ function e(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;'
 var M=document.getElementById('r');addEventListener('hashchange',function(){location.reload()});
 function show(h){M.innerHTML=h}
 function stamps(){var n=new Date();return {utc:n.toISOString().replace('T',' ').replace(/\.\d+Z$/,' UTC'),loc:n.toLocaleString('en-US',{year:'numeric',month:'long',day:'numeric',hour:'numeric',minute:'2-digit',second:'2-digit',timeZoneName:'short'})}}
-function sealImg(cls){return '<img class="seal" src="seal-eae.webp?v=3" width="168" height="168" alt="Official seal of El Aprendiz Eléctrico Academy">'}
+function sealImg(cls){return '<img class="seal" src="seal-eae.webp?v=5" width="168" height="168" alt="Official seal of El Aprendiz Eléctrico Academy">'}
 function contactBtn(){return '<a class="btn s" href="mailto:hola@elaprendizelectrico.com?subject=Credential%20verification%20inquiry">Contact the Academy</a>'}
 function actions(extra){return '<div class="actions"><button class="btn p" type="button" id="bp" onclick="window.print()">Print / Save Verification Report</button><button class="btn s" type="button" id="bc" onclick="cp(location.href,this,\'Copy Verification Link\')">Copy Verification Link</button>'+(extra||'')+'</div>'}
 function cp(t,btn,label){function done(){btn.textContent='Copied ✓';btn.classList.add('done');setTimeout(function(){btn.textContent=label;btn.classList.remove('done')},1800)}
@@ -191,7 +191,7 @@ function audit(kid,sigState,revState){
  +'<div class="f w"><dt>Verification Timestamp</dt><dd>'+e(t.loc)+'<small>'+e(t.utc)+' · verified live in this browser</small></dd></div>'
  +'</dl><p class="note">The QR code carries the credential data and a digital signature. This page recomputes the signature against the academy&rsquo;s published public key; if any character of the data is changed, the signature no longer matches.</p></section>'}
 function bad(title,why,kid,sigState){
- show('<div class="sheet bad"><div class="status"><img class="seal" src="seal-eae.webp?v=3" width="168" height="168" alt="" style="opacity:.35;filter:grayscale(1)"><div class="txt">'
+ show('<div class="sheet bad"><div class="status"><img class="seal" src="seal-eae.webp?v=5" width="168" height="168" alt="" style="opacity:.35;filter:grayscale(1)"><div class="txt">'
  +'<span class="badge"><span class="ic">&#10005;</span>Unverified / Invalid Signature</span>'
  +'<h1>'+e(title||'This credential could not be verified')+'</h1>'
  +'<p>'+e(why||'The verification data is missing, altered, or was not issued by El Aprendiz Eléctrico Academy.')+'</p>'
@@ -202,7 +202,7 @@ function bad(title,why,kid,sigState){
  +LEGAL+'</div>');
 }
 function landing(){
- show('<div class="sheet land"><div class="status"><img class="seal" src="seal-eae.webp?v=3" width="168" height="168" alt="Official seal of El Aprendiz Eléctrico Academy"><div class="txt">'
+ show('<div class="sheet land"><div class="status"><img class="seal" src="seal-eae.webp?v=5" width="168" height="168" alt="Official seal of El Aprendiz Eléctrico Academy"><div class="txt">'
  +'<div class="brand s" style="color:#7a5c0e;font-size:11.5px;letter-spacing:2px;font-weight:700;text-transform:uppercase">For employers, contractors &amp; HR teams</div>'
  +'<h1 style="margin:8px 0 6px">Verify an El Aprendiz Eléctrico Academy credential</h1>'
  +'<p>This is the official registry used to confirm whether a Certificate of Completion for <b>Electrical Helper Fundamentals</b> is authentic, unaltered and not revoked.</p></div></div>'
@@ -246,7 +246,7 @@ function landing(){
    +'</dl><div class="cmp">The data above is protected by a digital signature. If the name, hours or date on the certificate you were shown differ from this page, that certificate is not valid.</div></section>';
   if(re){
    var rx='';if(re.date||re.at)rx+='<p><b>Revocation date:</b> '+e(re.date||re.at)+'</p>';if(re.reason)rx+='<p><b>Reason:</b> '+e(re.reason)+'</p>';
-   show('<div class="sheet rv"><div class="status"><img class="seal" src="seal-eae.webp?v=3" width="168" height="168" alt="" style="opacity:.35;filter:grayscale(1)"><div class="txt">'
+   show('<div class="sheet rv"><div class="status"><img class="seal" src="seal-eae.webp?v=5" width="168" height="168" alt="" style="opacity:.35;filter:grayscale(1)"><div class="txt">'
     +'<span class="badge"><span class="ic">&#10005;</span>Credential Revoked</span>'
     +'<h1>'+e(a[3])+'</h1>'
     +'<p>Credential <code>'+e(a[2])+'</code> was authentically issued by El Aprendiz Eléctrico Academy but has since been <b>revoked</b> and is no longer valid.</p>'+rx
